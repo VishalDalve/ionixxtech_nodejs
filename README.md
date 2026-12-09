@@ -7,9 +7,10 @@
 | **Stack** | Node.js, TypeScript (strict), NestJS 11 on Fastify |
 | **Quality** | **221 tests** (unit, property-based, HTTP end-to-end), **98.6% statement coverage**, lint clean |
 | **Storage** | In-memory only: nothing survives a restart (a requirement) |
+| **Answers** | **[`ANSWERS.md`](ANSWERS.md)**: my approach, assumptions, challenges, production plan, LLM usage, and the open (pending) decisions |
 | **More** | [`docs/NESTJS-GUIDE.md`](docs/NESTJS-GUIDE.md) (every NestJS concept used, for a newcomer), Swagger UI at `/docs` |
 
-**Jump to:** [Highlights](#2-core-implementation-highlights) · [Architecture](#3-architecture) · [Quick start](#5-quick-start) · [API](#6-api-reference) · [Testing](#10-testing) · [Observability](#11-observability) · [Trade-offs](#12-trade-offs) · [Limitations](#14-limitations-read-before-relying-on-this)
+**Jump to:** [Answers](ANSWERS.md) · [Highlights](#2-core-implementation-highlights) · [Architecture](#3-architecture) · [Quick start](#5-quick-start) · [API](#6-api-reference) · [Testing](#10-testing) · [Observability](#11-observability) · [Trade-offs](#12-trade-offs) · [Limitations](#14-limitations-read-before-relying-on-this)
 
 ---
 
@@ -568,3 +569,7 @@ docs/NESTJS-GUIDE.md         beginner explanation of every NestJS concept used
 ```
 
 Unit specs sit next to the code as `*.spec.ts`.
+
+---
+
+For my approach, assumptions, challenges, production plan, LLM usage and the open product decisions, see **[`ANSWERS.md`](ANSWERS.md)**.
